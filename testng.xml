@@ -1,0 +1,9 @@
+
+<suite name="All Suites">
+  <test  name="Smoke Tests">
+    <Packages>
+    <Package>sanity</Package>
+    <Package>Smoke_suite</Package>
+    </Packages>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
